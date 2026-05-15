@@ -1,0 +1,19 @@
+services:
+  - type: worker
+    name: crypto-trading-bot
+    env: node
+    buildCommand: npm install
+    startCommand: node bot.js
+    envVars:
+      - key: BITOPRO_API_KEY
+        sync: false
+      - key: BITOPRO_SECRET_KEY
+        sync: false
+      - key: BITOPRO_EMAIL
+        sync: false
+      - key: BITGET_API_KEY
+        sync: false
+      - key: BITGET_SECRET_KEY
+        sync: false
+      - key: BITGET_PASSPHRASE
+        sync: false
